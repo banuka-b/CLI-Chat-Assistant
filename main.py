@@ -1,5 +1,6 @@
 from chat import chat
 
+
 def main():
     print("CLI Chat Assistant >>> (Exit: type exit )\n ")
     history     = [{
