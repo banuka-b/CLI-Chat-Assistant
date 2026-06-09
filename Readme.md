@@ -11,7 +11,8 @@ A terminal chatbot with memory built with Python + Groq API.
 ## Setup
 1. Clone the repo
 2. Get a free API key from [console.groq.com](https://console.groq.com)
-3. Create `.env` and add your key:4. Run `pip install -r requirements.txt`
+3. Create `.env` and add your key:
+4. Run `pip install -r requirements.txt`
 5. Run `python main.py`
 
 ## Tech
