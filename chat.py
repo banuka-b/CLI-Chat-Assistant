@@ -12,7 +12,7 @@ def chat(history: list) -> str:
     )
     full_response   = "" 
     for chunk in response:
-        delta      = chunk.choices[0].delta.content
+        delta       = chunk.choices[0].delta.content
         if delta :
             print(delta, end ="", flush=True)
             full_response += delta
